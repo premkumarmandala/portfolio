@@ -16,7 +16,6 @@ portfolio/
 └── assets/               # Directory holding all static assets (CSS, JS, Images, PDFs).
     │
     ├── styles.css        # Main stylesheet governing the overall look, feel, and responsiveness.
-    ├── loader.css        # Styles explicitly for the animated loading screen.
     ├── script.js         # Javascript functionality (menu, animations, modals).
     ├── prem 5pdf.pdf     # Resume document linked in the hero section.
     │
@@ -38,7 +37,6 @@ This is where the magic happens and what makes the website dynamic and visually 
 
 *   **Style Files (`.css`)**: 
     *   `styles.css` handles the primary design: colors, layout elements, typography, and responsive mobile adaptations.
-    *   `loader.css` handles the specific styles and logic for the CSS-based initial loading animation when the website is refreshed.
 *   **Scripting (`.js`)**: 
     *   `script.js` contains custom vanilla Javascript. It manages interactions like toggling the mobile menu, displaying the full-size certificate modals, and potentially adding scroll animations.
 *   **Media Assets**: Contains all images seen on the site, including the background effects, hero profile picture (`homepage.jpg`), thumbnails for various project cards, and images of internship/professional certificates.

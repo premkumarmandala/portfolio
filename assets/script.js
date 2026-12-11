@@ -9,19 +9,12 @@ function resizeCanvas() {
 resizeCanvas();
 window.addEventListener('resize', resizeCanvas);
 
-// Loader Removal
-window.addEventListener('load', () => {
-    const loader = document.getElementById('loader');
-    setTimeout(() => {
-        if (loader) {
-            loader.classList.add('loader-hidden');
-            setTimeout(() => {
-                loader.style.display = 'none';
-                initScrollReveal();
-            }, 800);
-        }
-    }, 300); // Reduced delay before hiding loader
-});
+// Initialize scroll reveal immediately once DOM is ready
+if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initScrollReveal);
+} else {
+    initScrollReveal();
+}
 
 // Particle class
 class Particle {
@@ -129,7 +122,7 @@ animate();
 function openModal(imageSrc) {
     const modal = document.getElementById('certModal');
     const modalImg = document.getElementById('fullCertImage');
-    modal.style.display = "block";
+    modal.style.display = "flex";
     modalImg.src = imageSrc;
     document.body.style.overflow = "hidden"; // Prevent scrolling
 }
@@ -140,13 +133,22 @@ function closeModal() {
     document.body.style.overflow = "auto"; // Re-enable scrolling
 }
 
-// Close modal when clicking outside the image
-window.onclick = function (event) {
+// Close modal when clicking outside the image or pressing Escape
+window.addEventListener('click', (event) => {
     const modal = document.getElementById('certModal');
-    if (event.target == modal) {
+    if (event.target === modal) {
         closeModal();
     }
-}
+});
+
+window.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') {
+        const modal = document.getElementById('certModal');
+        if (modal && modal.style.display === 'flex') {
+            closeModal();
+        }
+    }
+});
 
 // Mobile Menu Functionality
 const menuIcon = document.getElementById('menu-icon');

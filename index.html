@@ -11,21 +11,10 @@
     href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="assets/styles.css">
-  <link rel="stylesheet" href="assets/loader.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 
 <body>
-  <div id="loader" class="loader-wrapper">
-    <div class="loader-content">
-      <div class="loader-icon">
-        <div class="loader-circle"></div>
-        <div class="loader-circle"></div>
-        <div class="loader-logo">P</div>
-      </div>
-      <div class="loader-text">Loading My Portfolio</div>
-    </div>
-  </div>
   <div class="bg-glow"></div>
   <canvas id="bg-animation"></canvas>
 
@@ -55,10 +44,10 @@
       <section class="home" id="About">
         <div class="hero-container">
           <div class="hero-content">
-            <h1 class="glitch-text">Full-Stack Developer & <span>AI/ML Enthusiast</span></h1>
+            <h1 class="glitch-text">Full-Stack Developer & <span>AI Native Developer</span></h1>
             <p class="subtitle">Hello, I am <span class="highlight">Mandala Premkumar</span></p>
-            <p class="description">Computer Science student specializing in Full-stack Development and AI/ML. I build
-              scalable web architectures and intelligent data solutions.</p>
+            <p class="description">Computer Science student and AI Native Developer building scalable full-stack
+              architectures and intelligent, AI-powered applications.</p>
             <div class="quote-box">
               <p>“Forgetting what is behind and straining toward what is ahead.”</p>
               <cite>— Philippians 3:13</cite>
@@ -108,8 +97,8 @@
             <p style="font-size: 0.75rem; opacity: 0.8;"><i class="fas fa-map-marker-alt"></i> Visakhapatnam, Andhra
               Pradesh</p>
             <div class="edu-stat"> Computer Science Engineering </div>
-            <div class="edu-stat">CGPA: 7.38</div>
-            <div class="edu-stat">Percentage: 73.8%</div>
+            <div class="edu-stat">CGPA: 7.61</div>
+            <div class="edu-stat">Percentage: 76.1%</div>
           </div>
 
           <div class="edu-box circle-card reveal-up delay-2">
@@ -149,8 +138,8 @@
           <p style="color: var(--primary); font-weight: 700; margin-bottom: 20px;">COUNCIL FOR SKILLS AND COMPETENCIES
             (CSC INDIA)|AICTE</p>
 
-          <div style="display: flex; gap: 40px; flex-wrap: wrap; align-items: flex-start; justify-content: center;">
-            <div style="flex: 1; min-width: 200px;">
+          <div class="experience-body">
+            <div class="experience-details">
 
               <ul class="skill-category ul" style="padding: 0; list-style: none;">
                 <li style="margin-bottom: 15px; display: flex; gap: 10px; color: var(--text-main);">
@@ -181,8 +170,8 @@
           </div>
           <p style="color: var(--primary); font-weight: 700; margin-bottom: 20px;">INTERNPE | JAIPUR, RAJASTHAN</p>
 
-          <div style="display: flex; gap: 40px; flex-wrap: wrap; align-items: flex-start; justify-content: center;">
-            <div style="flex: 1; min-width: 200px;">
+          <div class="experience-body">
+            <div class="experience-details">
               <ul class="skill-category ul" style="padding: 0; list-style: none;">
                 <li style="margin-bottom: 15px; display: flex; gap: 10px; color: var(--text-main);">
                   <span style="color: var(--primary);">✦</span> Completed 4-week intensive program in AI and Machine
@@ -194,7 +183,7 @@
               </ul>
             </div>
 
-            <div style="display: flex; gap: 15px; flex: 0 0 auto; flex-wrap: wrap; justify-content: center;">
+            <div class="experience-certs">
               <!-- Offer Letter -->
               <div class="certificate portrait" onclick="openModal('assets/internpe_offer.jpg')"
                 style="width: 160px; padding: 10px;">
@@ -478,9 +467,8 @@
       <section id="contact">
         <h2>Thank you</h2>
         <h1>Contact <span>Me</span></h1>
-        <div class="edu-container" style="max-width: 1000px; margin: 0 auto;">
-          <div class="contact-box"
-            style="flex: 1; background: var(--bg-card); padding: 40px; border-radius: 24px; text-align: center; display: flex; flex-direction: column; justify-content: center; align-items: center; border: 1px solid rgba(255, 255, 255, 0.05); backdrop-filter: blur(20px);">
+        <div class="edu-container contact-grid">
+          <div class="contact-box">
             <i class="fas fa-paper-plane" style="font-size: 3rem; color: var(--primary); margin-bottom: 20px;"></i>
             <h3 style="margin-bottom: 15px; color: #fff;">Drop a Message</h3>
             <p
@@ -495,7 +483,7 @@
             </a>
           </div>
 
-          <div class="skill-category" style="margin-top: 0;">
+          <div class="skill-category contact-info-card">
             <h3>Let's Connect</h3>
             <p><i class="fas fa-envelope"></i> <a
                 href="https://mail.google.com/mail/?view=cm&fs=1&to=premkumarmandala123@gmail.com" target="_blank"
