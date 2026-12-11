@@ -931,6 +931,18 @@ section.active-reveal {
   flex-direction: column;
 }
 
+.project-card.featured-client {
+  border-color: rgba(0, 162, 255, 0.38);
+  background: linear-gradient(180deg, rgba(0, 162, 255, 0.07) 0%, rgba(255, 255, 255, 0.03) 100%);
+  box-shadow: 0 18px 45px rgba(0, 162, 255, 0.14);
+}
+
+.client-badge {
+  background: linear-gradient(135deg, rgba(0, 162, 255, 0.22), rgba(0, 251, 255, 0.18));
+  border-color: rgba(0, 251, 255, 0.45);
+  color: var(--secondary);
+}
+
 .project-card:hover {
   transform: translateY(-10px) scale(1.02);
   border-color: var(--primary);
